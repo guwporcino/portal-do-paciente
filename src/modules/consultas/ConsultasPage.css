@@ -1,0 +1,42 @@
+.consultas {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.consultas__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--gray-800);
+}
+
+.consultas__error {
+  padding: 2rem;
+  text-align: center;
+  color: #991b1b;
+}
+
+.consultas__section {
+  margin-bottom: 1rem;
+}
+
+.consultas__section-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--gray-600);
+  margin-bottom: 1rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--unimed-green-bg);
+}
+
+.consultas__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 1rem;
+}
+
+.consultas__empty {
+  padding: 2rem;
+  text-align: center;
+  color: var(--gray-500);
+}

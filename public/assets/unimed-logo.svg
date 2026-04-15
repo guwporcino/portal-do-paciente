@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 100" fill="#fff">
+  <text x="10" y="72" font-family="Arial Black, Arial, sans-serif" font-weight="900" font-size="68" letter-spacing="-2">Unimed</text>
+  <g transform="translate(280,12)">
+    <polygon points="35,0 70,60 52.5,60 35,28 17.5,60 0,60"/>
+    <polygon points="35,22 58,60 47,60 35,40 23,60 12,60"/>
+  </g>
+</svg>

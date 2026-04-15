@@ -1,0 +1,69 @@
+.appointment-card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  border-left: 4px solid var(--gray-300);
+  transition: box-shadow 0.2s, transform 0.15s;
+}
+
+.appointment-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.appointment-card--scheduled {
+  border-left-color: var(--unimed-green);
+}
+
+.appointment-card--done {
+  border-left-color: var(--unimed-green-dark);
+}
+
+.appointment-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.appointment-card__specialty {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--gray-800);
+}
+
+.appointment-card__status {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 0.25rem 0.65rem;
+  border-radius: 12px;
+  background: var(--gray-200);
+  color: var(--gray-600);
+  letter-spacing: 0.3px;
+}
+
+.appointment-card--scheduled .appointment-card__status {
+  background: var(--unimed-green-bg);
+  color: var(--unimed-green-dark);
+}
+
+.appointment-card--done .appointment-card__status {
+  background: #e0f2e9;
+  color: #065f38;
+}
+
+.appointment-card__doctor {
+  font-size: 0.9rem;
+  color: var(--gray-500);
+  margin-bottom: 0.75rem;
+}
+
+.appointment-card__details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--gray-600);
+}

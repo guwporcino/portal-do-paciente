@@ -1,0 +1,178 @@
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.dashboard__greeting h1 {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--gray-800);
+}
+
+.dashboard__greeting p {
+  color: var(--gray-500);
+  font-size: 0.92rem;
+  margin-top: 0.25rem;
+}
+
+.dashboard__card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  border-left: 4px solid var(--unimed-green);
+}
+
+.dashboard__card:hover {
+  box-shadow: var(--shadow-md);
+}
+
+.dashboard__card--full {
+  width: 100%;
+}
+
+.dashboard__card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--unimed-green);
+  margin-bottom: 1rem;
+}
+
+.dashboard__plan-info {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.92rem;
+  color: var(--gray-700);
+}
+
+.dashboard__cards-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+
+.dashboard__next-appointment {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+  color: var(--gray-700);
+}
+
+.dashboard__next-specialty {
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--gray-800);
+}
+
+.dashboard__next-location {
+  color: var(--gray-500);
+  font-size: 0.85rem;
+}
+
+.dashboard__empty-text {
+  color: var(--gray-400);
+  font-size: 0.9rem;
+}
+
+.dashboard__exams-summary {
+  display: flex;
+  gap: 2rem;
+}
+
+.dashboard__exam-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.dashboard__exam-number {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: var(--unimed-green);
+}
+
+.dashboard__exam-label {
+  font-size: 0.78rem;
+  color: var(--gray-500);
+  text-align: center;
+}
+
+.dashboard__schedule-link {
+  color: var(--unimed-green);
+  font-size: 0.92rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.dashboard__schedule-link:hover {
+  color: var(--unimed-green-dark);
+  text-decoration: underline;
+}
+
+.dashboard__recent-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.dashboard__recent-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--gray-100);
+  font-size: 0.9rem;
+}
+
+.dashboard__recent-item:last-child {
+  border-bottom: none;
+}
+
+.dashboard__recent-info {
+  color: var(--gray-700);
+}
+
+.dashboard__recent-info strong {
+  color: var(--gray-800);
+  font-weight: 600;
+}
+
+.dashboard__recent-meta {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.dashboard__recent-date {
+  color: var(--gray-500);
+  font-size: 0.85rem;
+}
+
+.dashboard__recent-status {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 12px;
+  background: var(--gray-200);
+  color: var(--gray-600);
+}
+
+.dashboard__recent-status--agendada {
+  background: var(--unimed-green-bg);
+  color: var(--unimed-green-dark);
+}
+
+.dashboard__recent-status--realizada {
+  background: #e0f2e9;
+  color: #065f38;
+}
+
+@media (max-width: 768px) {
+  .dashboard__cards-row {
+    grid-template-columns: 1fr;
+  }
+}

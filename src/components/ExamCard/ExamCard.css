@@ -1,0 +1,78 @@
+.exam-card {
+  background: #fff;
+  border-radius: var(--radius);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-sm);
+  border-left: 4px solid var(--gray-300);
+  transition: box-shadow 0.2s, transform 0.15s;
+}
+
+.exam-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-1px);
+}
+
+.exam-card--pending {
+  border-left-color: #d97706;
+}
+
+.exam-card--result {
+  border-left-color: var(--unimed-green);
+}
+
+.exam-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.exam-card__name {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: var(--gray-800);
+}
+
+.exam-card__status {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  padding: 0.25rem 0.65rem;
+  border-radius: 12px;
+  background: var(--gray-200);
+  color: var(--gray-600);
+  letter-spacing: 0.3px;
+}
+
+.exam-card--pending .exam-card__status {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.exam-card--result .exam-card__status {
+  background: var(--unimed-green-bg);
+  color: var(--unimed-green-dark);
+}
+
+.exam-card__doctor {
+  font-size: 0.9rem;
+  color: var(--gray-500);
+  margin-bottom: 0.75rem;
+}
+
+.exam-card__details {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--gray-600);
+}
+
+.exam-card__result {
+  margin-top: 0.75rem;
+  padding: 0.75rem;
+  background: var(--unimed-green-pale);
+  border-radius: var(--radius);
+  font-size: 0.88rem;
+  color: var(--unimed-green-dark);
+}
